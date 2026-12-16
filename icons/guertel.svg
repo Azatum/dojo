@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- App-Symbol „Gürtel“: geknoteter schwarzer Judo-Gürtel auf Rot (wie das Android-Symbol) -->
+  <rect width="108" height="108" fill="#B3261E"/>
+  <g transform="translate(19 19) scale(0.7)">
+    <path fill="#1C1A17" d="M12,40 L88,40 Q90,40 90,42 L90,51 Q90,53 88,53 L12,53 Q10,53 10,51 L10,42 Q10,40 12,40 Z"/>
+    <path fill="#1C1A17" d="M45,52 L38,80 L47,80 L51,54 Z M55,52 L62,78 L71,78 L59,54 Z"/>
+    <path fill="#1C1A17" stroke="#B3261E" stroke-width="2" d="M44,35 L56,35 Q59,35 59,38 L59,54 Q59,57 56,57 L44,57 Q41,57 41,54 L41,38 Q41,35 44,35 Z"/>
+  </g>
+</svg>
